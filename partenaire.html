@@ -1,12 +1,13 @@
 <!DOCTYPE html>
+
 <html lang="fr">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8"/>
 <title>Redirection vers /devenir-partenaire-superlife.html</title>
-<meta name="robots" content="noindex, follow">
-<meta http-equiv="refresh" content="0; url=/devenir-partenaire-superlife.html">
-<link rel="canonical" href="https://superlifeofficiel.com/devenir-partenaire-superlife.html">
-<meta name="description" content="Cette page a été déplacée vers /devenir-partenaire-superlife.html">
+<meta content="noindex, follow" name="robots"/>
+<meta content="0; url=/devenir-partenaire-superlife.html" http-equiv="refresh"/>
+<link href="https://superlifeofficiel.com/devenir-partenaire-superlife.html" rel="canonical"/>
+<meta content="Cette page a été déplacée vers /devenir-partenaire-superlife.html" name="description"/>
 <script>window.location.replace('/devenir-partenaire-superlife.html');</script>
 <style>
 body{font-family:system-ui,sans-serif;text-align:center;padding:60px 20px;background:#FBF7EE;color:#5C3A1A}
@@ -27,5 +28,37 @@ a{color:#A55A26;font-weight:700}
 </head>
 <body>
 <p>Redirection en cours... <a href="/devenir-partenaire-superlife.html">Cliquez ici si vous n'êtes pas redirigé</a>.</p>
+<div aria-labelledby="eperfPopupTitle" aria-modal="true" id="eperfPopupV3" role="dialog" style="position:fixed;inset:0;z-index:99999;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(10,9,8,.62);backdrop-filter:blur(8px)">
+<div style="width:100%;max-width:520px;background:#f7f4ee;color:#16151a;border:1px solid #d8c49a;border-radius:20px;box-shadow:0 30px 90px rgba(0,0,0,.35);padding:34px 30px 28px;position:relative;font-family:'DM Sans',system-ui,sans-serif">
+<button aria-label="Fermer" onclick="eperfCloseV3()" style="position:absolute;top:12px;right:12px;border:0;background:transparent;font-size:22px;cursor:pointer;color:#6f552c" type="button">×</button>
+<div style="font-family:Georgia,serif;font-size:24px;font-weight:700;letter-spacing:.02em;margin-bottom:18px">e<span style="color:#8b6c38">P</span>erformance</div>
+<h2 id="eperfPopupTitle" style="font-family:Georgia,serif;font-size:30px;line-height:1.05;font-weight:600;margin:0 0 12px">Votre activité mérite un site qui vend.</h2>
+<p style="font-size:15px;line-height:1.6;color:#3f3b42;margin:0 0 22px">ePerformance conçoit des sites clairs, rapides et mesurables pour les entrepreneurs et les PME.</p>
+<a href="https://eperformance.pro/?utm_source=superlifeofficiel&amp;utm_medium=popup&amp;utm_campaign=site_web&amp;utm_content=commercial" id="eperfPopupCta" rel="noopener" style="display:inline-flex;align-items:center;justify-content:center;background:#16151a;color:#f7f4ee;text-decoration:none;border-radius:999px;padding:14px 22px;font-weight:600;font-size:15px" target="_blank">Découvrir ePerformance →</a>
+<div style="margin-top:16px;font-size:11px;color:#6f552c">Aucun engagement. Aucun prix affiché.</div>
+</div>
+</div>
+<script>
+(function(){
+  var KEY='eperf_popup_v3_seen';
+  try{if(localStorage.getItem(KEY))return;}catch(e){}
+  function show(){
+    var el=document.getElementById('eperfPopupV3');if(!el)return;
+    el.style.display='flex';
+    try{localStorage.setItem(KEY,String(Date.now()));}catch(e){}
+    if(window.fbq)fbq('trackCustom','ePerformancePopupView',{source:'superlifeofficiel'});
+    if(window.gtag)gtag('event','popup_view',{source:'superlifeofficiel'});
+  }
+  window.eperfCloseV3=function(){var el=document.getElementById('eperfPopupV3');if(el)el.style.display='none';};
+  document.getElementById('eperfPopupCta')?.addEventListener('click',function(){
+    if(window.fbq)fbq('trackCustom','ePerformancePopupCta',{source:'superlifeofficiel'});
+    if(window.gtag)gtag('event','popup_cta_click',{source:'superlifeofficiel'});
+  });
+  document.getElementById('eperfPopupV3')?.addEventListener('click',function(e){if(e.target===this)eperfCloseV3();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')eperfCloseV3();});
+  setTimeout(show,12000);
+  document.addEventListener('mouseout',function(e){if(e.clientY<=0)show();},{once:true});
+})();
+</script><div class="eperf-footer-credit" style="border-top:1px solid rgba(201,169,110,.28);margin:24px auto 0;padding:18px 12px 4px;max-width:1100px;text-align:center;font-family:inherit;font-size:.82rem;line-height:1.5;color:#d8c49a">Site conçu et propulsé par <strong>ePerformance</strong>. <a href="https://eperformance.pro/?utm_source=superlifeofficiel&amp;utm_medium=footer&amp;utm_campaign=site_web" target="_blank" rel="noopener" style="color:#c9a96e;text-decoration:underline;text-underline-offset:3px;font-weight:600">Découvrir ePerformance →</a></div>
 </body>
 </html>
